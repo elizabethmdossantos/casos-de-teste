@@ -1,0 +1,24 @@
+# 1. Cria o ambiente virtual (venv) para isolar as dependências do projeto
+python -m venv venv
+
+# 2. Ativa o ambiente virtual no PowerShell (necessário antes de instalar qualquer pacote)
+venv\Scripts\Activate.ps1
+
+# 3. Instala o framework do Pytest para rodar os testes
+pip install pytest
+
+# 4. Instala a extensão do Pytest para gerar relatórios visuais em HTML
+pip install pytest-html
+
+# 5. Executa um arquivo de teste específico mostrando os prints (-s) e detalhes (-v) no terminal
+pytest -s -v test_operacoes.py
+
+# 6. Executa os testes da raiz e gera um relatório HTML auto-contido (com CSS/imagens embutidos)
+pytest -v -s --html=reports.html --self-contained-html
+
+# 7. Entra na pasta "tests" (caso seus arquivos de teste estejam organizados lá dentro)
+cd tests
+
+# 8. Executa os testes especificando a pasta e salva o relatório dentro dela
+pytest -v -s --html=tests/reports.html --self-contained-html tests/
+
