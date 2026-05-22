@@ -14,7 +14,7 @@ pip install pytest-html
 pytest -s -v test_operacoes.py
 
 # 6. Executa os testes da raiz e gera um relatório HTML auto-contido (com CSS/imagens embutidos)
-pytest -v -s --html=reports.html --self-contained-html
+pytest -v -s --html=test_banco_sessao.html --self-contained-html
 
 # 7. Entra na pasta "tests" (caso seus arquivos de teste estejam organizados lá dentro)
 cd tests
